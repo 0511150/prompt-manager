@@ -11,3 +11,11 @@ coverage/
 *.zip
 *.pem
 *.key
+
+# Local agent instructions and tooling
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+.agents/
+.codex/
+
+# Publishing drafts (keep locally)
+[Nn][Oo][Dd][Ee][Ss][Ee][Ee][Kk].[Mm][Dd]
