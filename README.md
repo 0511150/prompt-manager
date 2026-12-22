@@ -60,3 +60,5 @@
 动图录自本机运行的真实项目，使用示例内容。
 
 用着顺手的话，欢迎给个 Star。遇到不好用的地方，也欢迎 [提个 Issue](https://github.com/0511150/prompt-manager/issues)。
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/0511150/prompt-manager)
