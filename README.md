@@ -1,5 +1,7 @@
 # Prompt 私人工作台
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/0511150/prompt-manager)
+
 **给常用的 Prompt 找个家，用的时候少翻聊天记录。**
 
 好用的提示词收藏了一堆，散在聊天记录、笔记和各种文档里，真要用时又找不到。找到之后，还得把里面的人名、语气、需求挨个改一遍。
@@ -62,3 +64,4 @@
 用着顺手的话，欢迎给个 Star。遇到不好用的地方，也欢迎 [提个 Issue](https://github.com/0511150/prompt-manager/issues)。
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/0511150/prompt-manager)
+
